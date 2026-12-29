@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="MOS Suite Logo">
+  <defs>
+    <!-- mossls optical origami palette -->
+    <linearGradient id="mos-cyan" x1="28" y1="74" x2="150" y2="156" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="48%" stop-color="#67e5ea"/>
+      <stop offset="100%" stop-color="#00a9b1"/>
+    </linearGradient>
+    <linearGradient id="mos-silver" x1="128" y1="62" x2="196" y2="198" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fafafc"/>
+      <stop offset="32%" stop-color="#e4e5eb"/>
+      <stop offset="76%" stop-color="#bec1ca"/>
+      <stop offset="100%" stop-color="#9ca3b4"/>
+    </linearGradient>
+    <linearGradient id="mos-shadow" x1="94" y1="168" x2="162" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c6c7cf"/>
+      <stop offset="48%" stop-color="#686866"/>
+      <stop offset="100%" stop-color="#15191d"/>
+    </linearGradient>
+    <linearGradient id="mos-cobalt" x1="164" y1="126" x2="232" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13161b"/>
+      <stop offset="56%" stop-color="#004eff"/>
+      <stop offset="98%" stop-color="#cfffbc"/>
+    </linearGradient>
+    <linearGradient id="mos-lime" x1="24" y1="194" x2="96" y2="146" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dfff6a"/>
+      <stop offset="42%" stop-color="#00a9b1"/>
+      <stop offset="100%" stop-color="#0a1633"/>
+    </linearGradient>
+    <linearGradient id="mos-ring" x1="24" y1="24" x2="232" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67e5ea" stop-opacity="0.72"/>
+      <stop offset="50%" stop-color="#3b7bff" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#cfffbc" stop-opacity="0.62"/>
+    </linearGradient>
+    <radialGradient id="mos-core" cx="50%" cy="50%" r="52%">
+      <stop offset="0%" stop-color="#00c4cc" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#004eff" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#06080d" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="mos-glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle outer precision prism ring -->
+  <circle cx="128" cy="128" r="108" fill="url(#mos-core)" stroke="url(#mos-ring)" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.72"/>
+
+  <!-- Stacked back diamond layer (represents the 39-plugin suite stack) -->
+  <g opacity="0.5">
+    <path d="M128 18 L220 71 L220 185 L128 238 L36 185 L36 71 Z" fill="none" stroke="#67e5ea" stroke-width="1.25" stroke-opacity="0.38"/>
+  </g>
+  <!-- Offset inner optical facets framing the origami M -->
+  <g filter="url(#mos-glow)">
+    <!-- Back-top cyan prism shard -->
+    <path d="M128 34 L182 66 L128 98 L74 66 Z" fill="url(#mos-cyan)" opacity="0.28"/>
+    <path d="M128 34 L182 66 L128 98 L74 66 Z" fill="none" stroke="#67e5ea" stroke-width="1.1" stroke-opacity="0.55"/>
+
+    <!-- Bottom-left lime/navy origami underfold (echoes mossls _01) -->
+    <path d="M30 182 L76 182 C85 182 91 177 96 168 L112 135 C90 146 50 165 30 182 Z" fill="url(#mos-lime)"/>
+
+    <!-- Middle shadow valley fold (echoes mossls _02) -->
+    <path d="M108 134 L152 108 L174 172 C170 180 162 184 152 184 L132 184 C124 184 119 179 116 171 Z" fill="url(#mos-shadow)"/>
+
+    <!-- Right cobalt-to-laser return fold (echoes mossls _03) -->
+    <path d="M174 118 L194 106 C201 103 207 107 210 114 L230 164 C232 169 229 175 223 175 L194 175 C186 175 181 170 179 162 Z" fill="url(#mos-cobalt)"/>
+
+    <!-- Front-left main cyan ribbon fold (echoes mossls _04) -->
+    <path d="M30 182 L94 74 C101 62 117 61 126 72 L159 114 C132 128 84 154 30 182 Z" fill="url(#mos-cyan)"/>
+
+    <!-- Front-right anodized silver ribbon fold (echoes mossls _05) -->
+    <path d="M133 178 L166 105 C172 91 191 88 202 100 L185 128 L163 178 C159 185 151 188 142 187 C135 186 130 182 133 178 Z" fill="url(#mos-silver)"/>
+
+    <!-- Precision laser node sparkles representing plugin modules -->
+    <circle cx="128" cy="34" r="3.4" fill="#cfffbc"/>
+    <circle cx="220" cy="71" r="2.6" fill="#67e5ea"/>
+    <circle cx="36" cy="185" r="2.6" fill="#cfffbc"/>
+  </g>
+</svg>

@@ -1,16 +1,16 @@
 <!DOCTYPE html>
-<html lang="zh" dir="ltr">
+<html lang="zh" dir="ltr" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mossls — 全部项目</title>
 <meta name="description" content="mossls 的全部项目，可按类型、适用软件筛选。">
-<meta name="theme-color" content="#fff7ee">
-<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#06080d">
+<meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/app-icon.png">
-<link rel="stylesheet" href="css/style.css">
-<script>(function(){var r=document.documentElement;r.classList.add('js');try{var t=localStorage.getItem('mossls.theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';r.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#111116':'#fff7ee';}catch(e){}})();</script>
+<link rel="stylesheet" href="css/style.css?v=20261230c">
+<script>(function(){var r=document.documentElement;r.classList.add('js');try{var q=new URLSearchParams(location.search).get('theme');var t=(q==='dark'||q==='light')?q:localStorage.getItem('mossls.theme');if(t!=='dark'&&t!=='light')t='dark';r.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='dark'?'#06080d':'#f2f5fa';}catch(e){r.dataset.theme='dark';}})();</script>
 </head>
 <body data-page="all">
 <a class="skip" href="#main" data-i18n="a11y.skip">跳到主要内容</a>
@@ -71,7 +71,7 @@
       <p class="footer__tag" data-i18n="footer.tagline">小而好用的工具，一起做。</p>
     </div>
     <div class="footer__links">
-      <a href="https://github.com/KOGGUA-EDIT" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://github.com/mossls-studio" target="_blank" rel="noopener">GitHub ↗</a>
       <a href="index.html" data-i18n="nav.home">首页</a>
       <a href="team.html" data-i18n="nav.team">团队</a>
       <a href="#main">Top ↑</a>
@@ -83,8 +83,8 @@
   </div>
 </footer>
 
-<script src="js/i18n.js"></script>
-<script src="js/data.js"></script>
-<script src="js/main.js"></script>
+<script src="js/i18n.js?v=20261230b"></script>
+<script src="js/data.js?v=20261230b"></script>
+<script src="js/main.js?v=20261230b"></script>
 </body>
 </html>
